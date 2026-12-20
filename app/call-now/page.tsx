@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 const PHONE = "+1 (973) 794-0012";
-const PHONE_TEL = "tel:+19797940012";
+const PHONE_TEL = "tel:+19737940012";
 
 export default function CallNowPage() {
   return (
