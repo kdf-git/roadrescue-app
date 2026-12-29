@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [
+      {
+        source: "/jump-start-battery.html",
+        destination: "/jump-start",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
