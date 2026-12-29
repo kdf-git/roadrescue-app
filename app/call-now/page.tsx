@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import TelClickTracker from "../components/TelClickTracker";
 
 export const metadata: Metadata = {
   title: "Call Now – Emergency Tire Service | RoadRescue",
@@ -11,6 +12,7 @@ const PHONE_TEL = "tel:+19737940012";
 export default function CallNowPage() {
   return (
     <div className="min-h-screen bg-gray-50">
+      <TelClickTracker />
       {/* Header */}
       <header className="bg-[#1a3a5c] text-white py-4 px-6 flex items-center justify-between sticky top-0 z-50 shadow-lg">
         <span className="text-2xl font-bold">RoadRescue</span>
