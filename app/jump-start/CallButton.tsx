@@ -31,12 +31,7 @@ export default function CallButton({ children, className, position }: Props) {
   }
 
   return (
-    <a
-      href={TEL_HREF}
-      onClick={handleClick}
-      className={className}
-      aria-label={"Call The Road Rescue Team at " + PHONE_DISPLAY}
-    >
+    <a href={TEL_HREF} onClick={handleClick} className={className}>
       {children}
     </a>
   );
